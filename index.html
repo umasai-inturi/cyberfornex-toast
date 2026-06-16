@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toast </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/fabba98103.js" crossorigin="anonymous"></script>
+</head>
+<body>
+        <h1>Toast</h1>
+        <div class="buttons">
+                <button onclick="showToast(successMsg)">success</button>
+                <button onclick="showToast(errorMsg)">error</button>
+                <button onclick="showToast(infoMsg)">info</button>
+                <button onclick="showToast(warningMsg)">warning</button>
+        </div>
+    
+        <div id="toastBox">
+        
+        </div>
+   
+        <script>
+                let toastBox = document.getElementById('toastBox');
+                let successMsg= '<i class="fa-solid fa-check"></i> successfully submitted';
+                let errorMsg='<i class="fa-solid fa-exclamation"></i> something went wrong';
+                let infoMsg='<i class="fa-solid fa-info-circle"></i> this is an info message';
+                let warningMsg='<i class="fa-solid fa-warning"></i> this is a warning message';
+
+                function showToast(msg){
+                    let toast =document.createElement('div');
+                    toast.classList.add('toast');
+                    toast.innerHTML = msg;
+                    toastBox.appendChild(toast);
+
+                }
+        
+        </script>
+    
+</body>
+</html>
